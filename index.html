@@ -245,7 +245,7 @@
   <!-- ============================ FRANÇAIS ============================ -->
   <main lang="fr" data-content="fr">
     <h1>Politique de confidentialité de Palsecho</h1>
-    <p class="updated">Dernière mise à jour : 8 novembre 2026</p>
+    <p class="updated">Dernière mise à jour : 27 décembre 2026</p>
     <p class="intro">La présente politique de confidentialité décrit la manière dont l’application Palsecho, pour Android et Windows, accède aux informations présentes sur l’appareil de l’utilisateur et les utilise.</p>
 
     <section>
@@ -273,9 +273,10 @@
         <li>afficher la bibliothèque musicale ;</li>
         <li>lire les morceaux sélectionnés ;</li>
         <li>afficher les informations intégrées aux fichiers audio, telles que le titre, l’artiste, l’album, la durée et la pochette ;</li>
-        <li>gérer localement les playlists et les favoris.</li>
+        <li>gérer localement les playlists et les favoris ;</li>
+        <li>uniquement à la demande de l’utilisateur : modifier les tags et la pochette des fichiers, les renommer, en importer une copie dans Palsecho ou les supprimer de l’appareil.</li>
       </ul>
-      <p>Les fichiers audio ne sont ni copiés ni envoyés vers un serveur externe.</p>
+      <p>Les fichiers audio ne sont jamais envoyés vers un serveur externe.</p>
     </section>
 
     <section>
@@ -295,9 +296,11 @@
 
     <section>
       <h2><span class="num">5</span>Transmission et partage des données</h2>
-      <p>Palsecho ne transmet et ne partage aucune donnée avec des tiers.</p>
-      <p>L’application ne communique avec aucune API ni aucun serveur distant.</p>
-      <p>Les fichiers audio, métadonnées, pochettes, playlists, favoris et préférences restent uniquement stockés et traités sur l’appareil de l’utilisateur.</p>
+      <p>Palsecho ne transmet et ne partage aucune donnée avec des tiers, hormis dans les cas décrits ci-dessous.</p>
+      <p>L’application elle-même ne contacte aucune API ni aucun serveur distant.</p>
+      <p>Les fichiers audio, métadonnées, pochettes, playlists, favoris et préférences sont stockés et traités sur l’appareil de l’utilisateur.</p>
+      <p>Si l’utilisateur choisit de signaler un problème, Palsecho prépare un e-mail et l’ouvre dans sa propre application de messagerie. Il contient sa description, le type de retour choisi, la version de Palsecho, la plateforme, la version du système, le modèle de l’appareil et, s’il en joint une, son image. Rien n’est envoyé tant que l’utilisateur n’envoie pas lui-même le message ; le développeur le reçoit alors, avec l’adresse e-mail de l’expéditeur, et ne l’utilise que pour traiter la demande.</p>
+      <p>Sur Android, Palsecho demande à l’application Google Play installée sur l’appareil si une mise à jour est disponible. Google Play se charge de cette vérification et du téléchargement éventuel, selon la politique de confidentialité de Google.</p>
       <p>Exception sous Windows, uniquement si l’utilisateur active le réglage « Statut Discord » (désactivé par défaut) : le titre, l’artiste et l’album du morceau en cours de lecture, ainsi que sa progression, sont transmis à l’application Discord installée sur l’ordinateur, qui les affiche sur le profil Discord de l’utilisateur. Palsecho ne contacte toujours aucun serveur lui-même ; l’usage que Discord fait de ces informations relève de sa propre politique de confidentialité. Désactiver le réglage retire le statut.</p>
     </section>
 
@@ -309,9 +312,11 @@
         <li>les morceaux favoris ;</li>
         <li>les préférences de l’application ;</li>
         <li>les paramètres de lecture ;</li>
+        <li>l’historique et les statistiques d’écoute, la file d’attente et les recherches récentes ;</li>
         <li>les informations permettant d’organiser la bibliothèque musicale.</li>
       </ul>
-      <p>Ces données ne quittent pas l’appareil.</p>
+      <p>Palsecho n’envoie ces données vers aucun serveur.</p>
+      <p>En revanche, sur Android, si la sauvegarde est activée dans les paramètres du système, Android les inclut dans la sauvegarde de l’appareil, sur le compte Google de l’utilisateur ; les fichiers audio n’en font pas partie. Lors de la configuration d’un nouvel appareil, Android peut aussi y copier ces données, avec les fichiers audio importés dans Palsecho. Le développeur de Palsecho n’a accès ni à l’une ni à l’autre. L’utilisateur peut désactiver cette sauvegarde dans les paramètres Android.</p>
       <p>Sur Android, l’utilisateur peut supprimer les données propres à Palsecho depuis les paramètres Android ou en désinstallant l’application.</p>
       <p>Sur Windows, la désinstallation de Palsecho conserve ses données propres, afin qu’une réinstallation les retrouve. L’utilisateur peut les supprimer en effaçant le dossier <code>%APPDATA%\Palsecho</code>.</p>
       <p>Ni la désinstallation de Palsecho ni la suppression de ses données ne suppriment les fichiers audio personnels présents sur l’appareil.</p>
@@ -339,7 +344,7 @@
     <section>
       <h2><span class="num">10</span>Sécurité</h2>
       <p>Palsecho limite son accès aux informations strictement nécessaires au fonctionnement du lecteur musical.</p>
-      <p>Comme aucune donnée n’est envoyée vers un serveur, les informations traitées par l’application restent sous le contrôle de l’utilisateur sur son appareil.</p>
+      <p>Comme Palsecho n’envoie aucune donnée vers un serveur, les informations traitées par l’application restent sous le contrôle de l’utilisateur sur son appareil.</p>
     </section>
 
     <section>
@@ -357,13 +362,13 @@
       </a>
     </section>
 
-    <footer>Palsecho — lecteur de musique local. Aucune donnée ne quitte votre appareil. · <a href="windows.html#fr">Palsecho pour Windows</a></footer>
+    <footer>Palsecho — lecteur de musique local, sans compte ni publicité. · <a href="windows.html#fr">Palsecho pour Windows</a></footer>
   </main>
 
   <!-- ============================ ENGLISH ============================ -->
   <main lang="en" data-content="en" hidden>
     <h1>Palsecho privacy policy</h1>
-    <p class="updated">Last updated: 8 November 2026</p>
+    <p class="updated">Last updated: 27 December 2026</p>
     <p class="intro">This privacy policy describes how the Palsecho application, for Android and Windows, accesses and uses the information present on the user's device.</p>
 
     <section>
@@ -391,9 +396,10 @@
         <li>display the music library;</li>
         <li>play the selected tracks;</li>
         <li>show the information embedded in the audio files, such as title, artist, album, duration and cover art;</li>
-        <li>manage playlists and favourites locally.</li>
+        <li>manage playlists and favourites locally;</li>
+        <li>only when you ask for it: edit the tags and cover art of your files, rename them, import a copy of them into Palsecho, or delete them from the device.</li>
       </ul>
-      <p>Audio files are never copied nor sent to an external server.</p>
+      <p>Audio files are never sent to an external server.</p>
     </section>
 
     <section>
@@ -413,9 +419,11 @@
 
     <section>
       <h2><span class="num">5</span>Transmission and sharing of data</h2>
-      <p>Palsecho does not transmit or share any data with third parties.</p>
-      <p>The application does not communicate with any API or remote server.</p>
-      <p>Audio files, metadata, cover art, playlists, favourites and preferences remain stored and processed solely on the device.</p>
+      <p>Palsecho does not transmit or share any data with third parties, except in the cases described below.</p>
+      <p>The application itself contacts no API and no remote server.</p>
+      <p>Audio files, metadata, cover art, playlists, favourites and preferences are stored and processed on the device.</p>
+      <p>If you choose to report a problem, Palsecho prepares an email and opens it in your own mail application. It contains your description, the category you picked, the version of Palsecho, the platform, the system version, the device model and, if you attach one, your image. Nothing is sent until you send the message yourself; the developer then receives it, with your email address, and only uses it to handle your request.</p>
+      <p>On Android, Palsecho asks the Google Play application installed on the device whether an update is available. Google Play handles that check and any download, under Google’s own privacy policy.</p>
       <p>Exception on Windows, only when the user turns on the “Discord status” setting (off by default): the title, artist and album of the track being played, with its progress, are handed to the Discord application installed on the computer, which shows them on the user’s Discord profile. Palsecho itself still contacts no server; what Discord does with this information is governed by Discord’s own privacy policy. Turning the setting off removes the status.</p>
     </section>
 
@@ -427,9 +435,11 @@
         <li>favourite tracks;</li>
         <li>application preferences;</li>
         <li>playback settings;</li>
+        <li>the listening history and statistics, the play queue and the recent searches;</li>
         <li>the information used to organize the music library.</li>
       </ul>
-      <p>This data never leaves the device.</p>
+      <p>Palsecho never sends this data to any server.</p>
+      <p>On Android, however, if backup is turned on in the system settings, Android includes it in the backup of your device, on your Google account; your audio files are not part of that backup. When you set up a new device, Android can also copy this data to it, along with the audio files imported into Palsecho. Palsecho’s developer has access to neither. You can turn this backup off in the Android settings.</p>
       <p>On Android, you can delete Palsecho's own data from the Android settings, or by uninstalling the application.</p>
       <p>On Windows, uninstalling Palsecho keeps its own data, so that reinstalling it finds that data again. You can delete it by removing the <code>%APPDATA%\Palsecho</code> folder.</p>
       <p>Neither uninstalling Palsecho nor deleting its data deletes the personal audio files stored on the device.</p>
@@ -457,7 +467,7 @@
     <section>
       <h2><span class="num">10</span>Security</h2>
       <p>Palsecho limits its access to the information strictly necessary for the music player to work.</p>
-      <p>Because no data is sent to a server, the information processed by the application stays under your control, on your device.</p>
+      <p>Because Palsecho sends no data to a server, the information processed by the application stays under your control, on your device.</p>
     </section>
 
     <section>
@@ -475,7 +485,7 @@
       </a>
     </section>
 
-    <footer>Palsecho — local music player. No data ever leaves your device. · <a href="windows.html#en">Palsecho for Windows</a></footer>
+    <footer>Palsecho — local music player, with no account and no ads. · <a href="windows.html#en">Palsecho for Windows</a></footer>
   </main>
 
 </div>
